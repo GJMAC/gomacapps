@@ -1684,7 +1684,11 @@ h1 span {
         border-radius: 0px;
     }
 
-/* GoMacApps Contact Form  */
+
+
+    /*///*/
+
+/* GoMacApps Contact Form */
 
 .contact-panel {
     width: 100%;
@@ -1742,5 +1746,3 @@ h1 span {
         .contact-panel button:hover {
             background: var(--blue-2);
         }
-
-
