@@ -1684,3 +1684,63 @@ h1 span {
         border-radius: 0px;
     }
 
+/* GoMacApps Contact Form */
+
+.contact-panel {
+    width: 100%;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 28px;
+    box-sizing: border-box;
+}
+
+    .contact-panel form {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .contact-panel .form-group {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .contact-panel label {
+        font-weight: 600;
+        color: var(--ink);
+    }
+
+    .contact-panel input,
+    .contact-panel textarea {
+        width: 100%;
+        padding: 14px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: white;
+        color: var(--ink);
+        font: inherit;
+        box-sizing: border-box;
+    }
+
+    .contact-panel textarea {
+        min-height: 160px;
+        resize: vertical;
+    }
+
+    .contact-panel button {
+        padding: 14px 24px;
+        border: none;
+        border-radius: 8px;
+        background: var(--blue);
+        color: white;
+        font: inherit;
+        font-weight: 600;
+        cursor: pointer;
+    }
+
+        .contact-panel button:hover {
+            background: var(--blue-2);
+        }
+
+
